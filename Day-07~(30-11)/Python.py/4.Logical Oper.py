@@ -1,0 +1,6 @@
+print("Logical Operators")
+print(10 or 5)
+print(100 and 500)
+print(-1 or 5)
+print(5 or -1)
+print(10 > 5 and 6 > 14)

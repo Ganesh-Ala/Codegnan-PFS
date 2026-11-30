@@ -1,0 +1,8 @@
+print("Boolean Values")
+print(bool(0))
+print(bool(1))
+print(bool(-33))
+print(bool(3.14))
+print(bool("How are You  ?"))
+print(bool(" "))
+print(bool([ ]))
