@@ -1,0 +1,3 @@
+'''Total Marks
+Average Marks
+'''
