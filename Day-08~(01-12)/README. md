@@ -1,0 +1,151 @@
+
+# Day 08 – Classroom Learning & Practice Log
+
+**Date:** 1 December 2026 (Tuesday)  
+**Training Day:** 08  
+**Batch:** PFS-HYD-072  
+**Institute:** Codegnan, Hyderabad  
+**Course:** Python Full Stack Development
+
+---
+
+## 1. Python – Morning Classroom Session
+
+**Classroom notes:** Detailed trainer notes for this session were not provided in the learning record.
+
+### Python Programs Available in This Day's Repository
+
+The following programs are present in this day's folder. The topics below are identified from the actual committed code.
+
+### 1. Type Conversions
+
+File: `1.Type Convs.py`
+
+Topics represented:
+
+- Implicit Type Conversion
+- Explicit Type Conversion
+- Integer conversions
+- Float conversions
+- String conversions
+- Boolean conversions
+- Converting strings into lists, tuples and sets
+- Understanding TypeError and ValueError examples
+
+### 2. Output Formatting
+
+File: `2.Output Format.py`
+
+Topics represented:
+
+- Printing multiple values
+- Formatted output
+- Using f-strings
+- Displaying variables inside strings
+
+Example:
+
+```python
+name = "Ganesh Ala"
+age = 23
+
+print(f"My Name is {name} and My Age is {age}")
+```
+
+### 3. User Input
+
+File: `3.Input.py`
+
+Topics represented:
+
+- Taking input using `input()`
+- Converting input into integers using `int()`
+- Performing arithmetic operations using user input
+- Addition, subtraction, multiplication and division
+
+**Important code observation:** The division expression in the uploaded program uses `//`, which is floor division. It is different from normal division `/`.
+
+---
+
+## 2. Aptitude – Morning Classroom Session
+
+### Topics Recorded
+
+- Ratio
+- Square and Cube Tables
+- Types of Ratios
+- Inverse Ratio
+- Continued Ratio
+- Ratio-based practice
+
+### Key Revision Points
+
+- A ratio compares two or more quantities.
+- Ratios should be expressed using the same units before comparison.
+- An inverse ratio reverses the order of the compared terms.
+- A continued ratio compares three or more quantities, such as `a : b : c`.
+
+**Note:** Exact worksheet questions and numerical examples were not available in the recorded material.
+
+---
+
+## 3. Soft Skills – Morning Classroom Session
+
+### Activity: Drawing from Oral Directions
+
+The trainer announced an activity in which students would draw images by listening to spoken instructions.
+
+### Purpose of the Activity
+
+- Listen carefully to instructions.
+- Understand and remember verbal information.
+- Follow directions in the correct order.
+- Improve concentration and communication.
+- Convert spoken instructions into a visual result.
+
+**Activity Status:** The activity was announced for the next session. Completion was not reported in the available notes.
+
+---
+
+## 4. Independent Practice / GitHub Work
+
+The following Python files are present in this day's repository folder:
+
+- `1.Type Convs.py`
+- `2.Output Format.py`
+- `3.Input.py`
+
+These files are recorded as coding work in the repository.
+
+**Afternoon Application Practice:** Details were not provided in this record and are not included here.
+
+---
+
+## 5. Daily Reflection
+
+### Learning Captured
+
+- Python type conversion examples, formatted output and user input are represented in the day's committed programs.
+- Aptitude revision covered ratios and related concepts.
+- Soft Skills introduced a listening-and-drawing activity for the following session.
+
+### Pending / Not Provided
+
+- Detailed Python classroom notes from the trainer.
+- Exact Aptitude worksheet questions and answers.
+- Result of the Soft Skills drawing activity.
+- Afternoon Application Practice details.
+
+---
+
+## 6. Next Steps
+
+- Revise implicit and explicit type conversion.
+- Practise f-string formatting and taking integer input.
+- Review ratio, inverse ratio and continued ratio.
+- Be ready to follow the Soft Skills oral drawing instructions.
+- Add further classroom or practice details only when confirmed.
+
+---
+
+**Day 08 – Documentation prepared from the available classroom record and committed Python files.**
