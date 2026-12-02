@@ -63,7 +63,7 @@ An `if` statement placed inside another `if` statement.
 
 1. `1.Class Work.py` – Budget calculation using floor division and modulus.
 2. `2.Condi. Sta.py` – Food selection using if-elif-else.
-3. `HomeWork.py` – Reserved for classroom homework.
+3. `HomeWork/` – 20 Python homework solutions based on conditional statements.
 
 ## 2. Aptitude – Morning Classroom Session
 
