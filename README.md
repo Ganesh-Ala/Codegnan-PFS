@@ -37,6 +37,8 @@ This section contains my official classroom learning records, organized by train
 | Day 05 | 27 Nov 2026 | Python Revision | HCF & LCM | Feedback, Weaknesses & Salary Expectations | [View Day 05](Day-05~(27-11)/README.md) |
 | Day 06 | 28 Nov 2026 | Python Operators | Fractions, HCF, LCM & Ratio Practice | Communication Game | [View Day 06](Day-06~(28-11)/README.md) |
 | Day 07 | 30 Nov 2026 | Membership, Identity, Boolean, Logical Operators, Data Types & Type Conversion | HCF, LCM, Divisibility & Remainder Problems | Self-Introduction Practice | [View Day 07](Day-07~(30-11)/README.md) |
+| Day 08 | 01 Dec 2026 | Type Conversion, Output Formatting & User Input (recorded in Python files) | Ratio, Square & Cube Tables, Types of Ratios, Inverse & Continued Ratio | Drawing from Oral Directions – Activity Announced | [View Day 08](Day-08~(01-12)/README.md) |
+
 
 > New daily classroom records will be added here as the training progresses.
 
