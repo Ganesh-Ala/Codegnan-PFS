@@ -59,7 +59,11 @@ An `if` statement placed inside another `if` statement.
 
 **Practical / Classwork:** Add the actual Python programs from the Day 09 repository folder here. Do not record unverified programs as completed.
 
----
+### Programs Uploaded
+
+1. `1.Class Work.py` – Budget calculation using floor division and modulus.
+2. `2.Condi. Sta.py` – Food selection using if-elif-else.
+3. `HomeWork.py` – Reserved for classroom homework.
 
 ## 2. Aptitude – Morning Classroom Session
 
