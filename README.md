@@ -39,7 +39,7 @@ This section contains my official classroom learning records, organized by train
 | Day 07 | 30 Nov 2026 | Membership, Identity, Boolean, Logical Operators, Data Types & Type Conversion | HCF, LCM, Divisibility & Remainder Problems | Self-Introduction Practice | [View Day 07](Day-07~(30-11)/README.md) |
 | Day 08 | 01 Dec 2026 | Type Conversion, Output Formatting & User Input (recorded in Python files) | Ratio, Square & Cube Tables, Types of Ratios, Inverse & Continued Ratio | Drawing from Oral Directions – Activity Announced | [View Day 08](Day-08~(01-12)/README.md) |
 | Day 09 | 02 Dec 2026 | Conditional Statements – if, if-else, if-elif-else & Nested if | Ratio and Proportion – Combined, Compound, Inverse & Other Ratio Problems | Jam Session – Topic-Based Speaking Activity (My Turn Pending) | [View Day 09](Day-09~(02-12)/README.md) |
-
+| Day 10 | 03 Dec 2026 | Python If–elif–else Statements | Ratio and Proportion – Application Problems | Jam Session – Topic: Success (Completed) | [View Day 10](Day-10~(03-12)/README.md) |
 
 
 > New daily classroom records will be added here as the training progresses.
@@ -265,10 +265,25 @@ Codegnan-PFS/
 │   └── Python/
 │       └── Python Classroom Programs
 │
-└── Day-09~(02-12)/
+├── Day-09~(02-12)/
+│   ├── README.md
+│   ├── Classwork & Homework
+│   └── Python Programs
+│
+└── Day-10~(03-12)/
     ├── README.md
-    └── Python/
-        └── Python Classroom Programs & Classwork
+    ├── ClassWork/
+    │   ├── 01.py
+    │   └── 02.py
+    │
+    └── PSEUDOCODES/
+        ├── 01 - 08.py
+        ├── 09 - 11.py
+        ├── 12 - 16.py
+        ├── 17 - 24.py
+        ├── 25 - 27.py
+        ├── 28 - 30.py
+        └── 31 - 40.py
 
 │
 └── Future Daily Records/
