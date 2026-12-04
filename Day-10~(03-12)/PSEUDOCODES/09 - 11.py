@@ -13,13 +13,13 @@ x = 12
 y = 20
 answer = (x < y) AND (y < 25)
 PRINT answer
-Your answer: ___________________True and True___________________________
+Your answer: ___________________True___________________________
 
 11. Find answer.
 a = 8
 b = 12
 answer = (a > 10) OR (b == 12)
 PRINT answer
-Your answer: _______________Flase or True_______________________________
+Your answer: _______________True_______________________________
 
 ''')
