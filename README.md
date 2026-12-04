@@ -40,7 +40,7 @@ This section contains my official classroom learning records, organized by train
 | Day 08 | 01 Dec 2026 | Type Conversion, Output Formatting & User Input (recorded in Python files) | Ratio, Square & Cube Tables, Types of Ratios, Inverse & Continued Ratio | Drawing from Oral Directions – Activity Announced | [View Day 08](Day-08~(01-12)/README.md) |
 | Day 09 | 02 Dec 2026 | Conditional Statements – if, if-else, if-elif-else & Nested if | Ratio and Proportion – Combined, Compound, Inverse & Other Ratio Problems | Jam Session – Topic-Based Speaking Activity (My Turn Pending) | [View Day 09](Day-09~(02-12)/README.md) |
 | Day 10 | 03 Dec 2026 | Python If–elif–else Statements | Ratio and Proportion – Application Problems | Jam Session – Topic: Success (Completed) | [View Day 10](Day-10~(03-12)/README.md) |
-
+| Day 11 | 04 Dec 2026 | Conditional Statements, Nested if, FizzBuzz, Number Classification & Minimum of Three Numbers | Ratio and Proportion – Fractional Ratios, Squares, Cubes & Application Problems | Interview Questions – Loyalty, Technology Stack & Career Growth | [View Day 11](Day-11(04-12)/README.md) |
 
 > New daily classroom records will be added here as the training progresses.
 
@@ -271,19 +271,29 @@ Codegnan-PFS/
 │   └── Python Programs
 │
 └── Day-10~(03-12)/
+|    ├── README.md
+|   │   ├── 01.py
+|
+|    │   └── 02.py
+|    │
+|    └── PSEUDOCODES/
+|        ├── 01 - 08.py
+|        ├── 09 - 11.py
+|        ├── 12 - 16.py
+|        ├── 17 - 24.py
+|        ├── 25 - 27.py
+|        ├── 28 - 30.py
+|        └── 31 - 40.py
+└── Day-11(04-12)/
     ├── README.md
-    ├── ClassWork/
-    │   ├── 01.py
-    │   └── 02.py
-    │
-    └── PSEUDOCODES/
-        ├── 01 - 08.py
-        ├── 09 - 11.py
-        ├── 12 - 16.py
-        ├── 17 - 24.py
-        ├── 25 - 27.py
-        ├── 28 - 30.py
-        └── 31 - 40.py
+    └── ClassWork.py/
+        ├── 01.1.py
+        ├── 01.2.py
+        ├── 02.py
+        ├── 03.1.py
+        ├── 03.2.py
+        ├── 04.1.py
+        └── 04.2.py
 
 │
 └── Future Daily Records/
