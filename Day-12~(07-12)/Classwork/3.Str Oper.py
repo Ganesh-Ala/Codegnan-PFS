@@ -18,3 +18,11 @@ print("-" * 100)
 print("*" * 100)
 print(0 * 50)
 print("0 " * 30)
+print()
+
+print("Check wether the String Contains Vowles or Not")
+name = (input())
+if "a" or "e" or "i" or "o" or "u" in name:
+    print("Yes, Vowles are present")
+else:
+    print("Not Present")
