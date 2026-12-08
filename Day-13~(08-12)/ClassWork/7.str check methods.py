@@ -1,6 +1,7 @@
 print('''
-String Check Methods
-- islower()
+String Check Methods as HomeWork
+This Methods Returns Boolean Value as Result.
+- islower() 
 - isupper()
 - istitle()
 - isalpha()
