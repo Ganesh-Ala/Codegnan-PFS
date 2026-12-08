@@ -1,5 +1,5 @@
-num = 2003
-print(num.is_integer())
+num = "2003"
+print(num.isdigit())
 print()
 
 num2 = "Ganesh2003"
