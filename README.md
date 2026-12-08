@@ -1,4 +1,3 @@
-
 # Codegnan – Python Full Stack Development 🚀
 
 Welcome to my structured learning journey toward becoming a **Python Full Stack Developer**.
@@ -31,28 +30,19 @@ This section contains my official classroom learning records, organized by train
 | Day | Date | Python | Aptitude | Soft Skills | Documentation |
 |---|---|---|---|---|---|
 | Day 01 | 23 Nov 2026 | GitHub & LinkedIn Introduction | Orientation | Orientation | [View Day 01](Day-01~(23-11)/README.md) |
-
 | Day 02 | 24 Nov 2026 | Git & GitHub – First Commit | Number System – Fractions | Self-Introduction | [View Day 02](Day-02~(24-11)/README.md) |
-
 | Day 03 | 25 Nov 2026 | Python `print()` Function | Prime Factors | Self-Introduction Presentation | [View Day 03](Day-03~(25-11)/README.md) |
-
 | Day 04 | 26 Nov 2026 | Python Fundamentals, Variables & `id()` | Number System – Divisibility & Remainders | Classmate Presentations – Observation | [View Day 04](Day-04~(26-11)/README.md) |
-
 | Day 05 | 27 Nov 2026 | Python Revision | HCF & LCM | Feedback, Weaknesses & Salary Expectations | [View Day 05](Day-05~(27-11)/README.md) |
-
 | Day 06 | 28 Nov 2026 | Python Operators | Fractions, HCF, LCM & Ratio Practice | Communication Game | [View Day 06](Day-06~(28-11)/README.md) |
-
 | Day 07 | 30 Nov 2026 | Membership, Identity, Boolean, Logical Operators, Data Types & Type Conversion | HCF, LCM, Divisibility & Remainder Problems | Self-Introduction Practice | [View Day 07](Day-07~(30-11)/README.md) |
+| Day 08 | 01 Dec 2026 | Type Conversion, Output Formatting & User Input | Ratio, Square & Cube Tables, Types of Ratios, Inverse & Continued Ratio | Drawing from Oral Directions – Activity Announced | [View Day 08](Day-08~(01-12)/README.md) |
+| Day 09 | 02 Dec 2026 | Conditional Statements – `if`, `if-else`, `if-elif-else` & Nested `if` | Ratio and Proportion – Combined, Compound, Inverse & Other Ratio Problems | Jam Session – Topic-Based Speaking Activity (My Turn Pending) | [View Day 09](Day-09~(02-12)/README.md) |
+| Day 10 | 03 Dec 2026 | Python `if-elif-else` Statements | Ratio and Proportion – Application Problems | Jam Session – Topic: Success (Completed) | [View Day 10](Day-10~(03-12)/README.md) |
+| Day 11 | 04 Dec 2026 | Conditional Statements, Nested `if`, FizzBuzz, Number Classification & Minimum of Three Numbers | Ratio and Proportion – Fractional Ratios, Squares, Cubes & Application Problems | Interview Questions – Loyalty, Technology Stack & Career Growth | [View Day 11](Day-11(04-12)/README.md) |
+| Day 12 | 07 Dec 2026 | Strings, Indexing, Slicing, Concatenation & Repetition | Trainer on Leave – Exam Originally Scheduled for 08 Dec | Voca-Set English Test – Listening, Sentence Formation & Reading Instructions | [View Day 12](Day-12~(07-12)/README.md) |
+| Day 13 | 08 Dec 2026 | String Methods – Case Conversion, Stripping, Searching, Counting, Replacing, Splitting, Joining & Checking | Ratio and Proportion – Income, Expenditure, Savings, Salaries & Coin Problems (Exam Postponed to 09 Dec) | Interview Preparation – Personal Strengths, Grooming & Professional Appearance | [View Day 13](Day-13~(08-12)/README.md) |
 
-| Day 08 | 01 Dec 2026 | Type Conversion, Output Formatting & User Input (recorded in Python files) | Ratio, Square & Cube Tables, Types of Ratios, Inverse & Continued Ratio | Drawing from Oral Directions – Activity Announced | [View Day 08](Day-08~(01-12)/README.md) |
-
-| Day 09 | 02 Dec 2026 | Conditional Statements – if, if-else, if-elif-else & Nested if | Ratio and Proportion – Combined, Compound, Inverse & Other Ratio Problems | Jam Session – Topic-Based Speaking Activity (My Turn Pending) | [View Day 09](Day-09~(02-12)/README.md) |
-
-| Day 10 | 03 Dec 2026 | Python If–elif–else Statements | Ratio and Proportion – Application Problems | Jam Session – Topic: Success (Completed) | [View Day 10](Day-10~(03-12)/README.md) |
-
-| Day 11 | 04 Dec 2026 | Conditional Statements, Nested if, FizzBuzz, Number Classification & Minimum of Three Numbers | Ratio and Proportion – Fractional Ratios, Squares, Cubes & Application Problems | Interview Questions – Loyalty, Technology Stack & Career Growth | [View Day 11](Day-11(04-12)/README.md) |
-
-| Day 12 | 07 Dec 2026 | Strings, Indexing, Slicing, Concatenation & Repetition | Trainer on Leave – Aptitude Exam on 08 Dec 2026 | Voca-Set English Test – Listening, Sentence Formation & Reading Instructions | [View Day 12](Day-12~(07-12)/README.md) |
 > New daily classroom records will be added here as the training progresses.
 
 ---
@@ -271,6 +261,7 @@ Codegnan-PFS/
 │   ├── README.md
 │   └── Python/
 │       └── Python Classroom Programs & Homework
+│
 ├── Day-08~(01-12)/
 │   ├── README.md
 │   └── Python/
@@ -281,39 +272,58 @@ Codegnan-PFS/
 │   ├── Classwork & Homework
 │   └── Python Programs
 │
-└── Day-10~(03-12)/
-|    ├── README.md
-|   │   ├── 01.py
-|
-|    │   └── 02.py
-|    │
-|    └── PSEUDOCODES/
-|        ├── 01 - 08.py
-|        ├── 09 - 11.py
-|        ├── 12 - 16.py
-|        ├── 17 - 24.py
-|        ├── 25 - 27.py
-|        ├── 28 - 30.py
-|        └── 31 - 40.py
-└── Day-11(04-12)/
-|    ├── README.md
-|    └── ClassWork.py/
-|        ├── 01.1.py
-|        ├── 01.2.py
-|        ├── 02.py
-|        ├── 03.1.py
-|        ├── 03.2.py
-|        ├── 04.1.py
-|        └── 04.2.py
-└── Day-12~(07-12)/
-    ├── README.md
-    ├── Classwork/
-    │   ├── 1.Strings(ind).py
-    │   ├── 2.Slicing.py
-    │   └── 3.Str Oper.py
-    │
-    └── Homework/
-        └── 1.py
+├── Day-10~(03-12)/
+│   ├── README.md
+│   ├── 01.py
+│   ├── 02.py
+│   └── PSEUDOCODES/
+│       ├── 01 - 08.py
+│       ├── 09 - 11.py
+│       ├── 12 - 16.py
+│       ├── 17 - 24.py
+│       ├── 25 - 27.py
+│       ├── 28 - 30.py
+│       └── 31 - 40.py
+│
+├── Day-11(04-12)/
+│   ├── README.md
+│   └── ClassWork.py/
+│       ├── 01.1.py
+│       ├── 01.2.py
+│       ├── 02.py
+│       ├── 03.1.py
+│       ├── 03.2.py
+│       ├── 04.1.py
+│       └── 04.2.py
+│
+├── Day-12~(07-12)/
+│   ├── README.md
+│   ├── Classwork/
+│   │   ├── 1.Strings(ind).py
+│   │   ├── 2.Slicing.py
+│   │   └── 3.Str Oper.py
+│   └── Homework/
+│       └── 1.py
+│
+├── Day-13~(08-12)/
+│   ├── README.md
+│   ├── ClassWork/
+│   │   ├── 1.Str Methods.py
+│   │   ├── 2.Strips.py
+│   │   ├── 3.Indexing.py
+│   │   ├── 4.Count.py
+│   │   ├── 5.Splitting Str.py
+│   │   ├── 6.Joins.py
+│   │   └── 7.str check methods.py
+│   └── HomeWork/
+│       ├── 01.islower.py
+│       ├── 02.isupper.py
+│       ├── 03.istitle.py
+│       ├── 04.isalpha.py
+│       ├── 05.isdigit.py
+│       ├── 06.isalnum.py
+│       ├── 07.startswith.py
+│       └── 08.endswith.py
 │
 └── Future Daily Records/
 ```
@@ -363,5 +373,4 @@ I believe consistent practice, curiosity, discipline, and hands-on learning are 
 
 ---
 
-⭐ Thank you for visiting my learning repository !
-
+⭐ Thank you for visiting my learning repository!
