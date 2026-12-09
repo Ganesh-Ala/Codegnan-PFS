@@ -1,4 +1,4 @@
-name = "alaganesh"
+name = "ala ganesh"
 print(name.islower())
 print()
 
