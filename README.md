@@ -42,6 +42,7 @@ This section contains my official classroom learning records, organized by train
 | Day 11 | 04 Dec 2026 | Conditional Statements, Nested `if`, FizzBuzz, Number Classification & Minimum of Three Numbers | Ratio and Proportion – Fractional Ratios, Squares, Cubes & Application Problems | Interview Questions – Loyalty, Technology Stack & Career Growth | [View Day 11](Day-11(04-12)/README.md) |
 | Day 12 | 07 Dec 2026 | Strings, Indexing, Slicing, Concatenation & Repetition | Trainer on Leave – Exam Originally Scheduled for 08 Dec | Voca-Set English Test – Listening, Sentence Formation & Reading Instructions | [View Day 12](Day-12~(07-12)/README.md) |
 | Day 13 | 08 Dec 2026 | String Methods – Case Conversion, Stripping, Searching, Counting, Replacing, Splitting, Joining & Checking | Ratio and Proportion – Income, Expenditure, Savings, Salaries & Coin Problems (Exam Postponed to 09 Dec) | Interview Preparation – Personal Strengths, Grooming & Professional Appearance | [View Day 13](Day-13~(08-12)/README.md) |
+| Day 14 | 09 Dec 2026 | String Replacement, PAN Card Validation, Lists, Indexing, Slicing, List Operations & Nested Lists | Aptitude Examination – Result Expected 14 Dec | Creative Story Writing Using 20 Given Words | [View Day 14](Day-14~(09-12)/README.md) |
 
 > New daily classroom records will be added here as the training progresses.
 
@@ -324,7 +325,22 @@ Codegnan-PFS/
 │       ├── 06.isalnum.py
 │       ├── 07.startswith.py
 │       └── 08.endswith.py
-│
+├── Day-14~(09-12)/
+│   ├── README.md
+│   ├── ClassWork/
+│   │   ├── 1.String Replace(mail).py
+│   │   ├── 2.pan card.py
+│   │   ├── 3.List & Methods.py
+│   │   ├── 4.list 2.py
+│   │   ├── 5.List Operations.py
+│   │   └── 6.Nested List.py
+│   └── HomeWork/
+│       ├── 01.Username Valid.py
+│       ├── 02Email Verify.py
+│       ├── 03.Password Strenght Check.py
+│       ├── 04.Mobile Number Valid.py
+│       ├── 05.File Extn Valid.py
+│       └── 06.Vowel or Consont.py
 └── Future Daily Records/
 ```
 

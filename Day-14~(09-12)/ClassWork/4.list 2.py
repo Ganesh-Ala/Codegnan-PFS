@@ -3,7 +3,7 @@ print(l)
 print(l[0])
 print(l[-1])
 print(l[6])
-print(l[10])   - Intentionally raises an IndexError
+print(l[10])   - #Intentionally raises an IndexError
 print()
 
 
