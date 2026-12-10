@@ -7,7 +7,7 @@ print()
 lst = [10, 20, 30, 1, 2, 3, 20]
 ind = lst.index(20)
 print(ind)
-print(lst.index(20, 3))  #Starts checking from 3rd Position
+print(lst.index(20, 3))  #Starts checking from 3rd Index
 #print(lst.index(100)) - Intentional Error
 print()
 

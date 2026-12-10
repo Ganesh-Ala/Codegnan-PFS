@@ -43,6 +43,7 @@ This section contains my official classroom learning records, organized by train
 | Day 12 | 07 Dec 2026 | Strings, Indexing, Slicing, Concatenation & Repetition | Trainer on Leave – Exam Originally Scheduled for 08 Dec | Voca-Set English Test – Listening, Sentence Formation & Reading Instructions | [View Day 12](Day-12~(07-12)/README.md) |
 | Day 13 | 08 Dec 2026 | String Methods – Case Conversion, Stripping, Searching, Counting, Replacing, Splitting, Joining & Checking | Ratio and Proportion – Income, Expenditure, Savings, Salaries & Coin Problems (Exam Postponed to 09 Dec) | Interview Preparation – Personal Strengths, Grooming & Professional Appearance | [View Day 13](Day-13~(08-12)/README.md) |
 | Day 14 | 09 Dec 2026 | String Replacement, PAN Card Validation, Lists, Indexing, Slicing, List Operations & Nested Lists | Aptitude Examination – Result Expected 14 Dec | Creative Story Writing Using 20 Given Words | [View Day 14](Day-14~(09-12)/README.md) |
+| Day 15 | 10 Dec 2026 | List Mutability, List Methods, Index Finding, Counting, Sorting & Built-in Functions | Ages – Ratios, Present/Past/Future Age Problems; Re-exam Scheduled | Interview Preparation – “What Will You Bring to Our Company?” | [View Day 15](Day-15~(10-12)/README.md) |
 
 > New daily classroom records will be added here as the training progresses.
 
@@ -341,6 +342,14 @@ Codegnan-PFS/
 │       ├── 04.Mobile Number Valid.py
 │       ├── 05.File Extn Valid.py
 │       └── 06.Vowel or Consont.py
+├── Day-15~(10-12)/
+│   ├── README.md
+│   └── ClassWork/
+│       ├── 1.List Mutable.py
+│       ├── 2.List Methods.py
+│       ├── 3.Index Finding Methods.py
+│       ├── 4.Sorting Methods.py
+│       └── 5.Built-in Functions.py
 └── Future Daily Records/
 ```
 
