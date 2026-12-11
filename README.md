@@ -44,6 +44,7 @@ This section contains my official classroom learning records, organized by train
 | Day 13 | 08 Dec 2026 | String Methods – Case Conversion, Stripping, Searching, Counting, Replacing, Splitting, Joining & Checking | Ratio and Proportion – Income, Expenditure, Savings, Salaries & Coin Problems (Exam Postponed to 09 Dec) | Interview Preparation – Personal Strengths, Grooming & Professional Appearance | [View Day 13](Day-13~(08-12)/README.md) |
 | Day 14 | 09 Dec 2026 | String Replacement, PAN Card Validation, Lists, Indexing, Slicing, List Operations & Nested Lists | Aptitude Examination – Result Expected 14 Dec | Creative Story Writing Using 20 Given Words | [View Day 14](Day-14~(09-12)/README.md) |
 | Day 15 | 10 Dec 2026 | List Mutability, List Methods, Index Finding, Counting, Sorting & Built-in Functions | Ages – Ratios, Present/Past/Future Age Problems; Re-exam Scheduled | Interview Preparation – “What Will You Bring to Our Company?” | [View Day 15](Day-15~(10-12)/README.md) |
+| Day 16 | 11 Dec 2026 | Tuples – Characteristics, Indexing, Slicing, Immutability, Packing, Unpacking, Concatenation, Repetition, `index()` & `count()` | Re-examination Conducted – Result Pending | Classroom Participation – Presented Original Answer | [View Day 16](Day-16~(11-12)/README.md) |
 
 > New daily classroom records will be added here as the training progresses.
 
@@ -326,6 +327,7 @@ Codegnan-PFS/
 │       ├── 06.isalnum.py
 │       ├── 07.startswith.py
 │       └── 08.endswith.py
+│
 ├── Day-14~(09-12)/
 │   ├── README.md
 │   ├── ClassWork/
@@ -342,6 +344,7 @@ Codegnan-PFS/
 │       ├── 04.Mobile Number Valid.py
 │       ├── 05.File Extn Valid.py
 │       └── 06.Vowel or Consont.py
+│
 ├── Day-15~(10-12)/
 │   ├── README.md
 │   └── ClassWork/
@@ -350,6 +353,12 @@ Codegnan-PFS/
 │       ├── 3.Index Finding Methods.py
 │       ├── 4.Sorting Methods.py
 │       └── 5.Built-in Functions.py
+│
+├── Day-16~(11-12)/
+│   ├── README.md
+│   └── ClassWork/
+│       └── 1.Tuples and Methods.py
+│
 └── Future Daily Records/
 ```
 
