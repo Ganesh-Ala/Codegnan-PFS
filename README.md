@@ -48,6 +48,15 @@ This section contains my official classroom learning records, organized by train
 
 > New daily classroom records will be added here as the training progresses.
 
+## 🔗 Related Learning Repository
+
+My DSA demonstrations and independent practice are maintained separately:
+
+- [DSA & Practice Session – Combo Repository](https://github.com/Ganesh-Ala/DSA-Practice-Session)
+
+**Repository separation:**
+- `Codegnan-PFS`: Official classroom learning – Python, Aptitude and Soft Skills.
+- `DSA-Practice-Session`: DSA problems and independent practice activities.
 ---
 
 ## 🐍 Python Learning

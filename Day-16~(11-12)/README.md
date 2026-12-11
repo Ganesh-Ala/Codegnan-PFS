@@ -44,8 +44,8 @@
 The DSA instructor demonstrated six programming problems:
 
 1. [HackerRank – Hello World](https://www.hackerrank.com/challenges/py-hello-world/problem)
-2. [HackerRank – Arithmetic Operators](https://www.hackerrank.com/challenges/python-arithmetic-operators/problem)
-3. [HackerRank – Python Division](https://www.hackerrank.com/challenges/python-mod-divmod/problem)
+2. [HackerRank – Arithmetic Operators](https://www.hackerrank.com/challengespython-arithmetic-operators/problem)
+3. [HackerRank – Python Division](https://www.hackerrank.com/challenges/python-division/problem)
 4. [HackerRank – Mod Divmod](https://www.hackerrank.com/challenges/python-mod-divmod/problem)
 5. [HackerRank – Power – Mod Power](https://www.hackerrank.com/challenges/python-power-mod-power/problem)
 6. [LeetCode – Add Two Integers](https://leetcode.com/problems/add-two-integers/description/)
