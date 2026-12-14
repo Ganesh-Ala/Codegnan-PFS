@@ -6,7 +6,7 @@ print()
 word = input("Enter a Word: ")
 if len(word) < 5:
     print("Short Word")
-elif 5 <= len(word) >= 8:
+elif 5 <= len(word) <= 8:
     print("Medium Word")
 else:
     print("Long Word")
