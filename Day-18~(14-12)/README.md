@@ -117,7 +117,7 @@ The class was divided into groups of six members.
 | Area | Day 18 Record |
 |---|---|
 | Python | Sets and set operations |
-| Aptitude | Assessment result: 7/20 |
+| Aptitude | Assessment result: #/20 |
 | Soft Skills | Group presentation topic assigned |
 | Homework | Completed |
 | Presentation | Preparation required |
