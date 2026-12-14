@@ -46,6 +46,7 @@ This section contains my official classroom learning records, organized by train
 | Day 15 | 10 Dec 2026 | List Mutability, List Methods, Index Finding, Counting, Sorting & Built-in Functions | Ages – Ratios, Present/Past/Future Age Problems; Re-exam Scheduled | Interview Preparation – “What Will You Bring to Our Company?” | [View Day 15](Day-15~(10-12)/README.md) |
 | Day 16 | 11 Dec 2026 | Tuples – Characteristics, Indexing, Slicing, Immutability, Packing, Unpacking, Concatenation, Repetition, `index()` & `count()` | Re-examination Conducted – Result Pending | Classroom Participation – Presented Original Answer | [View Day 16](Day-16~(11-12)/README.md) |
 | Day 17 | 12 Dec 2026 | Dictionaries, Dictionary Methods & Shopping Cart Problem | No Class – Trainer Evaluating Examination Papers | Yes/No Restriction Challenge & Collaborative Story Building | [View Day 17](Day-17~(12-12)/README.md) |
+| Day 18 | 14 Dec 2026 | Sets, Set Methods, Set Operations & Customer Order Problem | Aptitude Examination – 7/20 (35%) | Group Presentation – “Working to Live or Living to Work” | [View Day 18](Day-18~(14-12)/README.md) |
 
 > New daily classroom records will be added here as the training progresses.
 
@@ -376,6 +377,13 @@ Codegnan-PFS/
 │       ├── 2.Dict Methods.py
 │       └── 3.Problem.py
 │ 
+├── Day-18~(14-12)/
+│   ├── README.md
+│   └── ClassWork/
+│       ├── 1.Set & Methods.py
+│       ├── 2.Operations.py
+│       └── 3.Problem.py
+│
 │
 └── Future Daily Records/
 ```
