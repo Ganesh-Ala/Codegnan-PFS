@@ -46,7 +46,7 @@ This section contains my official classroom learning records, organized by train
 | Day 15 | 10 Dec 2026 | List Mutability, List Methods, Index Finding, Counting, Sorting & Built-in Functions | Ages – Ratios, Present/Past/Future Age Problems; Re-exam Scheduled | Interview Preparation – “What Will You Bring to Our Company?” | [View Day 15](Day-15~(10-12)/README.md) |
 | Day 16 | 11 Dec 2026 | Tuples – Characteristics, Indexing, Slicing, Immutability, Packing, Unpacking, Concatenation, Repetition, `index()` & `count()` | Re-examination Conducted – Result Pending | Classroom Participation – Presented Original Answer | [View Day 16](Day-16~(11-12)/README.md) |
 | Day 17 | 12 Dec 2026 | Dictionaries, Dictionary Methods & Shopping Cart Problem | No Class – Trainer Evaluating Examination Papers | Yes/No Restriction Challenge & Collaborative Story Building | [View Day 17](Day-17~(12-12)/README.md) |
-| Day 18 | 14 Dec 2026 | Sets, Set Methods, Set Operations & Customer Order Problem | Aptitude Examination – #/20 (35%) | Group Presentation – “Working to Live or Living to Work” | [View Day 18](Day-18~(14-12)/README.md) |
+| Day 18 | 14 Dec 2026 | Sets, Set Methods, Set Operations & Customer Order Problem | Aptitude Examination – #/20 (#%) | Group Presentation – “Working to Live or Living to Work” | [View Day 18](Day-18~(14-12)/README.md) |
 | Day 19 | 15 Dec 2026 | Loops, For Loop Syntax, Range Function & Python Collection Comparison | Problems on Ages – Age Differences, Present/Past/Future Ages & Ratio Applications | Verbal Communication – Reading, Listening to Audio Clips & Answering Questions | [View Day 19](Day-19~(15-12)/README.md) |
 
 > New daily classroom records will be added here as the training progresses.
@@ -388,11 +388,11 @@ Codegnan-PFS/
 ├── Day-19~(15-12)/
 │   ├── README.md
 │   └── ClassWork/
-│       └── 1.Loops.py
-│       └── 2.n Numbers.py
-│       └── 3.Even Numbers.py
-│       └── 4.Odd Numbers.py
-│       └── 5.Problem.py
+│       ├── 1.Loops.py
+│       ├── 2.n Numbers.py
+│       ├── 3.Even Numbers.py
+│       ├── 4.Odd Numbers.py
+│       ├── 5.Problem.py
 │   
 │
 │
