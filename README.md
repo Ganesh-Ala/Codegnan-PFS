@@ -49,6 +49,7 @@ This section contains my official classroom learning records, organized by train
 | Day 18 | 14 Dec 2026 | Sets, Set Methods, Set Operations & Customer Order Problem | Aptitude Examination – #/20 (#%) | Group Presentation – “Working to Live or Living to Work” | [View Day 18](Day-18~(14-12)/README.md) |
 | Day 19 | 15 Dec 2026 | Loops, For Loop Syntax, Range Function & Python Collection Comparison | Problems on Ages – Age Differences, Present/Past/Future Ages & Ratio Applications | Verbal Communication – Reading, Listening to Audio Clips & Answering Questions | [View Day 19](Day-19~(15-12)/README.md) |
 | Day 20 | 16-12-2026 | While Loops | Partnership | Articles (A, An, The) | [Day 20](./Day-20~(16-12)/README.md) |
+| Day 21 | 17 Dec 2026 | Loop Control Statements – `continue` and `break` | Partnership – Addition & Withdrawal of Capital | Articles – A and An Practice; Exam Browser Setup Activity | [View Day 21](Day-21~(17-12)/README.md) |
 
 > New daily classroom records will be added here as the training progresses.
 
@@ -403,6 +404,28 @@ Codegnan-PFS/
 │       ├── 3.Remove Duplicates.py
 │       ├── 4.Factors.py
 │       └── 5.GCD.py
+│
+├── Day-21~(17-12)/
+│   ├── README.md
+│   └── ClassWork/
+│       ├── 1.1 to n in While Loops.py
+│       ├── 2.Even in While Loops.py
+│       ├── 3.Print Odd in While Loop.py
+│       ├── 4.Total Digits in a Number.py
+│       ├── 5.Sum of Digits.py
+│       ├── 6.Reverse the Numbers.py
+│       └── 7.Palindrome.py
+│
+│
+│
+│
+│
+│
+│
+│
+│
+│
+│
 │
 └── Future Daily Records/
 ```

@@ -1,11 +1,11 @@
 print("Count Total Digits in a Number.")
 print()
 
-n = int(input("Enter Few Numbers: "))
-print(len(str(n)))
+n = int(input("Enter a Number: "))
 count = 0
+
 while n != 0:
-    last_digit = n % 10
-    num = n // 10
-    count = count + 1
-print(count)
+    n = n // 10
+    count += 1
+
+print("Total Digits:", count)
