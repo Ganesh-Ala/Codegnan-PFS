@@ -41,7 +41,7 @@ Today's Python session focused on creating different patterns using nested loops
 
 ### ClassWork
 
-**File:** `1.py`
+**File:** `Patterns.py`
 
 The file contains all seven pattern implementations using nested loops.
 
