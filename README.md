@@ -430,7 +430,7 @@ Codegnan-PFS/
 ├── Day-23~(19-12)/
 │   ├── README.md
 │   └── ClassWork/
-│       └── 1.py
+│       └── Patterns.py
 │
 ├── Day-24~(21-12)/
 │   └── README.md
