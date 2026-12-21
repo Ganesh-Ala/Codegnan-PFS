@@ -52,6 +52,7 @@ This section contains my official classroom learning records, organized by train
 | Day 21 | 17 Dec 2026 | Loop Control Statements – `continue` and `break` | Partnership – Addition & Withdrawal of Capital | Articles – A and An Practice; Exam Browser Setup Activity | [View Day 21](Day-21~(17-12)/README.md) |
 | Day 22 | 18 Dec 2026 | Nested Loops, Prime Numbers & Patterns | Partnership – Investment, Time & Profit Sharing | Presentation Preparation | [View Day 22](Day-22~(18-12)/README.md) |
 | Day 23 | 19 Dec 2026 | Pattern Printing Using Nested Loops | No Class | Drawing Instructions & Communication Activity | [View Day 23](Day-23~(19-12)/README.md) |
+| Day 24 | 21 Dec 2026 | Python Homework Practice – Loops & Number Operations | Proportions & Continued Proportion | No Session – Trainer on Leave | [View Day 24](Day-24~(21-12)/README.md) |
 
 
 > New daily classroom records will be added here as the training progresses.
@@ -431,7 +432,8 @@ Codegnan-PFS/
 │   └── ClassWork/
 │       └── 1.py
 │
-│
+├── Day-24~(21-12)/
+│   └── README.md
 │
 │
 │

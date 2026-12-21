@@ -7,5 +7,5 @@ print()
 
 num = int(input("Enter a Number: "))
 
-for i in range (0, num):
-    print(i, end = " ")
+for i in range (num):
+    print(num - i, end = " ")
