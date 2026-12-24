@@ -55,6 +55,7 @@ This section contains my official classroom learning records, organized by train
 | Day 24 | 21 Dec 2026 | Python Homework Practice – Loops & Number Operations | Proportions & Continued Proportion | No Session – Trainer on Leave | [View Day 24](Day-24~(21-12)/README.md) |
 | Day 25 | 22 Dec 2026 | Python Functions | Percentages | Team Presentations – Team #4 preparation | [View Day 25](Day-25~(22-12)/README.md) |
 | Day 26 | 23 Dec 2026 | User Defined Functions & Types of Arguments | Percentages – Application Problems | Team #4 Presentation – Completed | [View Day 26](Day-26~(23-12)/README.md) |
+| Day 27 | 24 Dec 2026 | Functions – Default & Variable-Length Arguments | Percentages – Comparison & Applications | Team Presentations – Three Teams Completed | [View Day 27](Day-27~(24-12)/README.md) |
 
 
 
@@ -457,7 +458,16 @@ Codegnan-PFS/
 │       ├── 07.Keyword Arguments.py
 │       └── 08.Prime or Not.py
 │
-│
+├── Day-27~(24-12)/
+│   ├── README.md
+│   └── ClassWork/
+│       ├── 01.Sum of Two Numbers.py
+│       ├── 02.Sum of Three Numbers.py
+│       ├── 03.Sum of Four Numbers.py
+│       ├── 04.Four Numbers Add in One.py
+│       ├── 05.2,3,4 Numbers Multiply.py
+│       ├── 06.Variable Length Positinal Argument.py
+│       └── 07.Variable Length Keyword Argument.py
 │
 │
 │

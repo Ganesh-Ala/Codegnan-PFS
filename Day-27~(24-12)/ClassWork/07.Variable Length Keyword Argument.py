@@ -7,3 +7,4 @@ def percentage(*marks, **kwargs):
 
 res = percentage(89, 67, 87, name = 'Ganesh', batch = 'PFS-72')
 print(res)
+
