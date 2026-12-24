@@ -1,9 +1,10 @@
 print("1.Without Parametre and Without Return")
 
-def add():
-    a = 10
-    b = 5
-    c = a+b
-    print(c)
+a = 10
+b = 5
 
-print(add())
+def add(a,b):
+    c = a+b
+    return c
+
+print(add(a,b))
