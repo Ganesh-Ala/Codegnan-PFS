@@ -57,6 +57,7 @@ This section contains my official classroom learning records, organized by train
 | Day 26 | 23 Dec 2026 | User Defined Functions & Types of Arguments | Percentages – Application Problems | Team #4 Presentation – Completed | [View Day 26](Day-26~(23-12)/README.md) |
 | Day 27 | 24 Dec 2026 | Functions – Default & Variable-Length Arguments | Percentages – Comparison & Applications | Team Presentations – Three Teams Completed | [View Day 27](Day-27~(24-12)/README.md) |
 | Day 28 | 26 Dec 2026 | Python Problem-Solving Practice – AI-Assisted | Percentages – Increase, Decrease & Population | Team 8 Presentation – Completed | [View Day 28](Day-28~(26-12)/README.md) |
+| Day 29 | 28 Dec 2026 | Functions – Pass by Value, Pass by Reference & LEGB Variable Scope | Percentage Applications – Population, Successive Changes, Votes & Mixtures | Group Discussion – “Will AI Replace Human Jobs?” (12 Members) | [View Day 29](Day-29~(28-12)/README.md) |
 
 
 
@@ -473,7 +474,12 @@ Codegnan-PFS/
 ├── Day-28~(26-12)/
 │   └── README.md
 │
-│
+├── Day-29~(28-12)/
+│   ├── README.md
+│   └── ClassWork/
+│       ├── 01.Pass by Value.py
+│       ├── 02.Pass by Reference.py
+│       └── 03.Scope of Variables.py
 │
 │
 │
