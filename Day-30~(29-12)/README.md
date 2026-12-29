@@ -10,14 +10,14 @@
 
 ### Topics Covered
 
-- Meaning of recursion – a function calling itself repeatedly.
-- Base Condition – the condition that stops recursive calls.
-- Recursive Call – the function calling itself with a smaller problem.
+- Meaning of Recursion – A function calling itself.
+- Base Condition – The condition that stops recursive calls.
+- Recursive Call – A function calling itself with a smaller problem.
 - Direct Recursion.
 - Indirect Recursion.
-- Sum of Natural Numbers using recursion.
-- Factorial of a Number using recursion.
-- Generating numbers using recursive function calls.
+- Sum of Natural Numbers using Recursion.
+- Factorial of a Number using Recursion.
+- Generating numbers using Recursive Function Calls.
 
 ### ClassWork Programs
 
@@ -25,6 +25,7 @@
 2. `02.Finding Factorial.py`
 3. `03.Sum of n Numbers.py`
 4. `04.Sum of Digits in Number.py`
+5. `05.nth Fibonacci Number.py`
 
 ### Important Concepts
 
@@ -37,9 +38,13 @@ A recursive function mainly contains two parts:
 
 - Find the nth Fibonacci number using recursion.
 
-**Learning Focus:** Understanding how recursive calls work, identifying base conditions, and solving problems by breaking them into smaller problems.
+**Learning Focus:** Understanding recursive calls, identifying base conditions, and solving problems by breaking them into smaller problems.
 
-**Code Review Note:** The current sum-of-natural-numbers program returns `1` for both `n == 0` and `n == 1`. The zero case needs review because the sum of zero natural numbers should be `0`. The second number-generation example also needs review to verify its intended recursive behaviour.
+### Code Improvements
+
+- Corrected the second number-generation example to decrease the value during recursive calls and print numbers in ascending order.
+- Corrected the base condition in the sum-of-natural-numbers program so that `n == 0` returns `0`.
+- Added the recursive Fibonacci homework program to the ClassWork folder.
 
 ---
 
@@ -127,7 +132,7 @@ The session connected technical problem-solving, numerical reasoning and intervi
 - Practise writing recursive programs independently.
 - Improve dry-running and tracing recursive function calls.
 - Review base conditions carefully to avoid infinite recursion or incorrect results.
-- Attempt the Fibonacci recursion homework.
+- Practise Fibonacci recursion and understand how recursive calls work.
 - Revise percentage applications and practise additional problems.
 - Improve the structure and clarity of interview answers.
 - Continue strengthening independent coding ability and communication confidence.
