@@ -1,11 +1,11 @@
-print('1 to n numbers')
+print('n to 1 numbers')
 
 def generate(n):
-    if n == 0:      #base condition
+    if n == 0:
         return
 
-    print(n, end = ' ')
-    generate(n - 1)     #recursion call block
+    print(n, end=' ')
+    generate(n - 1)
 
 generate(5)
 
@@ -14,10 +14,10 @@ print()
 print('1 to n numbers')
 
 def generate2(n):
-    if n == 5:
+    if n == 0:
         return
 
-    print(n, end= ' ')
-    generate2(n)
+    generate2(n - 1)
+    print(n, end=' ')
 
 generate2(5)
