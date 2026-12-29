@@ -58,6 +58,7 @@ This section contains my official classroom learning records, organized by train
 | Day 27 | 24 Dec 2026 | Functions – Default & Variable-Length Arguments | Percentages – Comparison & Applications | Team Presentations – Three Teams Completed | [View Day 27](Day-27~(24-12)/README.md) |
 | Day 28 | 26 Dec 2026 | Python Problem-Solving Practice – AI-Assisted | Percentages – Increase, Decrease & Population | Team 8 Presentation – Completed | [View Day 28](Day-28~(26-12)/README.md) |
 | Day 29 | 28 Dec 2026 | Functions – Pass by Value, Pass by Reference & LEGB Variable Scope | Percentage Applications – Population, Successive Changes, Votes & Mixtures | Group Discussion – “Will AI Replace Human Jobs?” (12 Members) | [View Day 29](Day-29~(28-12)/README.md) |
+| Day 30 | 29 Dec 2026 | Recursion – Base Condition, Recursive Calls, Factorial, Sum of Natural Numbers & Sum of Digits | Percentage Applications – Increase, Decrease, Ratios, Salary & Savings | Written Interview Questions – 8 Questions Completed & Submitted | [View Day 30](Day-30~(29-12)/README.md) |
 
 
 
@@ -480,6 +481,23 @@ Codegnan-PFS/
 │       ├── 01.Pass by Value.py
 │       ├── 02.Pass by Reference.py
 │       └── 03.Scope of Variables.py
+│
+├── Day-30~(29-12)/
+│   ├── README.md
+│   └── ClassWork/
+│       ├── 01.Recursion.py
+│       ├── 02.Finding Factorial.py
+│       ├── 03.Sum of n Numbers.py
+│       ├── 04.Sum of Digits in Number.py
+│       └── 05.nth Fibonacci Number.py
+│
+│
+│
+│
+│
+│
+│
+│
 │
 │
 │
