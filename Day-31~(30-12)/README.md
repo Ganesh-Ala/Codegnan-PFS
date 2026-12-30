@@ -27,7 +27,7 @@
 2. `02.Square of a Number.py`
 3. `03.Find +ve, -ve or Zero.py`
 4. `04.Squares of a List.py`
-5. `05.py`
+5. `05.Remainder of Numbers Using Map.py`
 6. `06.Filter Even Numbers from List.py`
 7. `07.Sorted Function.py`
 8. `08.Enumurate.py`

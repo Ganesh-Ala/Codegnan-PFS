@@ -1,4 +1,4 @@
-print('Problem Name ?')
+print('05.Remainder of Numbers Using Map.py')
 
 def func(n):
     return n % 2
