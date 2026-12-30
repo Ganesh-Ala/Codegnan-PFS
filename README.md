@@ -2,7 +2,7 @@
 
 Welcome to my structured learning journey toward becoming a **Python Full Stack Developer**.
 
-This repository documents my daily learning, official classroom sessions, coding exercises, assignments, independent practice, technical concepts, projects, and progress during my Python Full Stack Development training at **Codegnan, Hyderabad**.
+This repository documents my daily learning, official classroom sessions, coding exercises, assignments, practice session, technical concepts, projects, and progress during my Python Full Stack Development training at **Codegnan, Hyderabad**.
 
 My goal is to build strong programming fundamentals, improve problem-solving skills, gain practical experience, and become job-ready through consistent learning and practice.
 
@@ -68,13 +68,13 @@ This section contains my official classroom learning records, organized by train
 
 ## 🔗 Related Learning Repository
 
-My DSA demonstrations and independent practice are maintained separately:
+My DSA demonstrations and  practice are maintained separately:
 
 - [DSA & Practice Session – Combo Repository](https://github.com/Ganesh-Ala/DSA-Practice-Session)
 
 **Repository separation:**
 - `Codegnan-PFS`: Official classroom learning – Python, Aptitude and Soft Skills.
-- `DSA-Practice-Session`: DSA problems and independent practice activities.
+- `DSA-Practice-Session`: DSA problems and  practice activities.
 ---
 
 ## 🐍 Python Learning
@@ -147,9 +147,9 @@ Areas of practice:
 
 ---
 
-## 💻 Independent Practice & Application Practice
+## 💻  Practice & Application Practice
 
-Classroom learning and independent practice are maintained separately.
+Classroom learning and  practice are maintained separately.
 
 This section tracks practical work completed outside the official regular classroom sessions.
 
@@ -533,7 +533,7 @@ The structure will be updated as new classroom sessions, coding practice, assign
 - Learn from errors and debugging.
 - Ask questions whenever concepts are unclear.
 - Revise previously learned topics.
-- Keep classroom learning separate from independent practice.
+- Keep classroom learning separate from  practice.
 - Maintain honest and accurate documentation.
 - Focus on practical implementation.
 - Improve a little every day.

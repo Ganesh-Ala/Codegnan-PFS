@@ -1,4 +1,4 @@
-print('Enumurate(Iterable): Returns list of Tuples with index and element')
+print('Enumerate(Iterable): Returns list of Tuples with index and element')
 
 l = 10, 20, 30, 40, 50
 print(list(enumerate(l)))
