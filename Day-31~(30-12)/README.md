@@ -30,7 +30,7 @@
 5. `05.Remainder of Numbers Using Map.py`
 6. `06.Filter Even Numbers from List.py`
 7. `07.Sorted Function.py`
-8. `08.Enumurate.py`
+8. `08.Enumerate Function.py`
 9. `09.Number Conversion.py`
 
 ### Important Concepts
