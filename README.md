@@ -60,7 +60,7 @@ This section contains my official classroom learning records, organized by train
 | Day 29 | 28 Dec 2026 | Functions – Pass by Value, Pass by Reference & LEGB Variable Scope | Percentage Applications – Population, Successive Changes, Votes & Mixtures | Group Discussion – “Will AI Replace Human Jobs?” (12 Members) | [View Day 29](Day-29~(28-12)/README.md) |
 | Day 30 | 29 Dec 2026 | Recursion – Base Condition, Recursive Calls, Factorial, Sum of Natural Numbers & Sum of Digits | Percentage Applications – Increase, Decrease, Ratios, Salary & Savings | Written Interview Questions – 8 Questions Completed & Submitted | [View Day 30](Day-30~(29-12)/README.md) |
 | Day 31 | 30 Dec 2026 | Anonymous Functions, Lambda, If-Else Expressions, `map()`, `filter()`, `sorted()`, `enumerate()` & Number Conversion | Coding and Decoding – Alphabet Positions, Reverse Positions, Word & Number Patterns | Group Discussion – Degree Is Just a Piece of Paper or Not; Arranged Marriage or Love Marriage | [View Day 31](Day-31~(30-12)/README.md) |
-
+| Day 32 | 31 Dec 2026 | List Comprehension, Set & Dictionary Comprehension, Dice Combinations, Conditional Comprehensions & Generators | Coding and Decoding – Alphabet, Word, Number & Symbol Patterns (Set 7) | Parts of Speech – 8 Types, Sentence Examples & Tense Headings; Exam Browser Setup Activity | [View Day 32](Day-32~(31-12)/README.md) |
 
 
 
@@ -505,7 +505,20 @@ Codegnan-PFS/
 │       ├── 08.Enumurate.py
 │       └── 09.Number Conversion.py
 │
-│
+├── Day-32~(31-12)/
+│   ├── README.md
+│   └── ClassWork/
+│       ├── 01.List Comprehension.py
+│       ├── 02.Print 1 to N Numbers.py
+│       ├── 03.Print 1 to N Numbers using List Comprehension.py
+│       ├── 04.Single Dice Combos.py
+│       ├── 05.First N Even Numbers.py
+│       ├── 06.First n Odd Numbers.py
+│       ├── 07.Convert Numbers into Binary Flags Using List Comprehension.py
+│       ├── 08.Two Dice Combinations with at Least One Four.py
+│       ├── 09.Two Dice Combinations with Odd Sum.py
+│       ├── 10.Convert Dice Sum into Odd-Even Flags.py
+│       └── 11.Generators.py
 │
 │
 │
