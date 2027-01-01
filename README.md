@@ -61,7 +61,7 @@ This section contains my official classroom learning records, organized by train
 | Day 30 | 29 Dec 2026 | Recursion – Base Condition, Recursive Calls, Factorial, Sum of Natural Numbers & Sum of Digits | Percentage Applications – Increase, Decrease, Ratios, Salary & Savings | Written Interview Questions – 8 Questions Completed & Submitted | [View Day 30](Day-30~(29-12)/README.md) |
 | Day 31 | 30 Dec 2026 | Anonymous Functions, Lambda, If-Else Expressions, `map()`, `filter()`, `sorted()`, `enumerate()` & Number Conversion | Coding and Decoding – Alphabet Positions, Reverse Positions, Word & Number Patterns | Group Discussion – Degree Is Just a Piece of Paper or Not; Arranged Marriage or Love Marriage | [View Day 31](Day-31~(30-12)/README.md) |
 | Day 32 | 31 Dec 2026 | List Comprehension, Set & Dictionary Comprehension, Dice Combinations, Conditional Comprehensions & Generators | Coding and Decoding – Alphabet, Word, Number & Symbol Patterns (Set 7) | Parts of Speech – 8 Types, Sentence Examples & Tense Headings; Exam Browser Setup Activity | [View Day 32](Day-32~(31-12)/README.md) |
-| Day-33 | 01-01-2027 | Python Exam Preparation (Lists, Tuples, Sets, Dictionaries, Loops and Functions); Aptitude Google Form Examination; Soft Skills Debate |
+| Day-33 | 01-01-27 | Python Exam Preparation (Lists, Tuples, Sets, Dictionaries, Loops and Functions); Aptitude Google Form Examination; Soft Skills Debate |
 
 
 
